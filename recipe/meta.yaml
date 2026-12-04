@@ -1,5 +1,5 @@
 {% set name = "ktch" %}
-{% set version = "0.11.1" %}
+{% set version = "0.12.0" %}
 
 {% set PYTHON = PYTHON | default("$PYTHON") %}
 
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/ktch-{{ version }}.tar.gz
-  sha256: 872ef5db27428f53d0a9c5c90d6cbc4ff7288dbe50c8d6b693e5ccdb6319063d
+  sha256: af5e7a512f25e028224b3cbcb1627c5be422a02bacde047703dabc96ea85d739
 
 build:
   noarch: python
