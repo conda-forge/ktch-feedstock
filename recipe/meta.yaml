@@ -1,5 +1,5 @@
 {% set name = "ktch" %}
-{% set version = "0.11.1" %}
+{% set version = "0.12.0" %}
 
 {% set PYTHON = PYTHON | default("$PYTHON") %}
 
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/ktch-{{ version }}.tar.gz
-  sha256: 872ef5db27428f53d0a9c5c90d6cbc4ff7288dbe50c8d6b693e5ccdb6319063d
+  sha256: af5e7a512f25e028224b3cbcb1627c5be422a02bacde047703dabc96ea85d739
 
 build:
   noarch: python
@@ -28,9 +28,9 @@ outputs:
       run:
         - python >={{ python_min }}
         - numpy >=2.0
-        - pandas >=3.0
+        - pandas >=2.2.2
         - pyarrow
-        - scikit-learn >=1.5
+        - scikit-learn >=1.6
         - scipy >=1.15
     test:
       imports:
@@ -51,7 +51,7 @@ outputs:
         - python >={{ python_min }}
         - {{ pin_subpackage(name, exact=True) }}
         - pooch >=1.3
-        - pillow >=9.0
+        - pillow >=9.3
     test:
       imports:
         - ktch.datasets
@@ -68,7 +68,7 @@ outputs:
         - python >={{ python_min }}
         - {{ pin_subpackage(name, exact=True) }}
         - matplotlib-base >=3.10
-        - plotly >=6.0
+        - plotly >=5.24
         - seaborn >=0.13.2
     test:
       imports:
