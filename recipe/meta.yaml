@@ -28,9 +28,9 @@ outputs:
       run:
         - python >={{ python_min }}
         - numpy >=2.0
-        - pandas >=3.0
+        - pandas >=2.2.2
         - pyarrow
-        - scikit-learn >=1.5
+        - scikit-learn >=1.6
         - scipy >=1.15
     test:
       imports:
@@ -51,7 +51,7 @@ outputs:
         - python >={{ python_min }}
         - {{ pin_subpackage(name, exact=True) }}
         - pooch >=1.3
-        - pillow >=9.0
+        - pillow >=9.3
     test:
       imports:
         - ktch.datasets
@@ -68,7 +68,7 @@ outputs:
         - python >={{ python_min }}
         - {{ pin_subpackage(name, exact=True) }}
         - matplotlib-base >=3.10
-        - plotly >=6.0
+        - plotly >=5.24
         - seaborn >=0.13.2
     test:
       imports:
